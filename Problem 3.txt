@@ -1,0 +1,5 @@
+Problem 3:
+Maximum XOR Pair
+A communication system stores device IDs in an array.
+• Find the pair of elements having the maximum XOR value.
+• Do not use Trie data structures.
